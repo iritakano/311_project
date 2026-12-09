@@ -125,9 +125,9 @@ function play_user_turn() {
 
     let [plus_count, minus_count] = evaluate_feedback(user_guess, secret);
 
-    user_attempts++;
-
     add_history("Your guess: " + format_num(user_guess) + " → Feedback: " + format_feedback(plus_count, minus_count));
+
+    user_attempts++;
 
     document.getElementById("guess-input").value = "";
 
@@ -311,7 +311,7 @@ function main() {
         "Attempts remaining: " + MAX_ATTEMPTS;
 
     document.getElementById("feedback").textContent =
-        "Use + for correct position and - for wrong position.";
+        "+ means correct digit in position and - means correct digit inwrong position.";
 
     document.getElementById("next-turn").disabled = true;
 }
