@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E8F0E3; /* Light sage green for the background */
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #355443; /* Dark forest green heading */
+}
+
+.game-container {
+    background-color: #FAF9F3; /* Cream color */
+    width: 90%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #C5D5BD; /* Sage green border */
+    box-shadow: 0 4px 12px rgba(53, 84, 67, 0.12);
+}
+
+input {
+    padding: 12px;
+    width: 150px;
+    font-size: 18px;
+    text-align: center;
+    margin: 10px;
+    border: 1px solid #B5C9AE; /* Sage green border */
+    border-radius: 8px;
+    background-color: #FFFFFF; /* White background */
+}
+
+input:focus {
+    outline: 2px solid #91A985; /* Darker sage green outline */
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #58745A; /* Matcha green */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #3F5C43; /* Darker matcha green */
+}
+
+button:disabled {
+    background-color: #8FA08A; /* Muted sage green, a bit darker for contrast */
+    color: white;
+    cursor: not-allowed;
+}
+
+#feedback {
+    margin: 15px;
+    font-weight: bold;
+    color: #355443; /* Dark forest green feedback text */
+}
+
+#history {
+    margin: 15px;
+    line-height: 1.6;
+    color: #61765D; /* Olive green history text */
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#history p {
+    margin: 4px 0;
+}

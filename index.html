@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GG's: The Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>GG's: The Guessing Game</h1>
+
+    <p>Guess the secret three-digit number!</p>
+
+    <div class="game-container">
+
+        <h2 id="turn-title">Your Turn</h2>
+
+        <p id="instructions">
+            Enter three different digits from 1 to 9.
+        </p>
+
+        <!-- User enters their guess -->
+        <input
+            type="text"
+            id="guess-input"
+            maxlength="3"
+            inputmode="numeric"
+            placeholder="123"
+        >
+
+        <button id="submit-guess">Submit Guess</button>
+
+        <!-- Attempts remaining -->
+        <p id="attempts">Attempts remaining: 7</p>
+
+        <!-- Feedback -->
+        <div id="feedback"></div>
+
+        <!-- Guess history -->
+        <h3>Guess History</h3>
+
+        <div id="history"></div>
+
+        <!-- Game buttons -->
+        <button id="next-turn" disabled>Next Turn</button>
+        <button id="restart">Restart Game</button>
+
+    </div>
+
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
