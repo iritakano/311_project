@@ -223,9 +223,6 @@ function play_computer_turn() {
     while (attempts < MAX_ATTEMPTS) {
         // Pick a random guess from the remaining candidates
         let guess = select_guess(possible_nums);
-
-        add_history("Computer's guess: " + format_num(guess));
-
         let feedback = get_user_feedback(guess, attempts + 1);
 
         // User pressed Cancel: stop the turn
@@ -239,7 +236,7 @@ function play_computer_turn() {
 
         attempts++;
 
-        add_history("Your feedback: " + format_feedback(plus_count, minus_count));
+        add_history("Computer's guess: " + format_num(guess) + " → Feedback: " + format_feedback(plus_count, minus_count));
 
         if (plus_count === 3) {
             add_history("The computer guessed your number!");
